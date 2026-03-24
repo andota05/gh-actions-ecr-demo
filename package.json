@@ -1,0 +1,21 @@
+{
+  "name": "gh-actions-ecr-demo",
+  "version": "1.0.0",
+  "description": "GitHub Actions で ECR デプロイデモ用",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andota05/gh-actions-ecr-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/andota05/gh-actions-ecr-demo/issues"
+  },
+  "homepage": "https://github.com/andota05/gh-actions-ecr-demo#readme"
+}
