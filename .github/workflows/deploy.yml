@@ -1,14 +1,14 @@
 name: Build and Push to ECR
 
-# https://docs.github.com/ja/actions/reference/workflows-and-actions/workflow-syntax
-on:
-  # 手動実行用：[アクション] タブに [ワークフローの実行] ボタンが表示されるようにするための設定
-  workflow_dispatch:
-
+# # https://docs.github.com/ja/actions/reference/workflows-and-actions/workflow-syntax
 # on:
-#   push:
-#     branches:
-#       - main
+#   # 手動実行用：[アクション] タブに [ワークフローの実行] ボタンが表示されるようにするための設定
+#   workflow_dispatch:
+
+on:
+  push:
+    branches:
+      - main
 
 jobs:
   build-and-push:

@@ -53,4 +53,6 @@ aws ecr describe-images --repository-name <ECRリポジトリ名>
 
 ## 参考
 
-[GitHub Actions ドキュメント](https://docs.github.com/ja/actions)
+- [GitHub Actions ドキュメント](https://docs.github.com/ja/actions)
+- [アマゾン ウェブ サービスでの OpenID Connect の構成](https://docs.github.com/ja/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-aws)
+- [GitHub Actions で AWS と連携する CI/CD 環境を構築する](https://zenn.dev/azunyan/articles/072b9644c17be9)
