@@ -50,3 +50,7 @@ aws ecr describe-images --repository-name <ECRリポジトリ名>
 
 # 該当のイメージ情報がjsonっぽい形式で情報が出力されていればＯＫ
 ```
+
+## 参考
+
+[GitHub Actions ドキュメント](https://docs.github.com/ja/actions)
